@@ -1,9 +1,9 @@
 #include "stdio.h"
-#include "Renderer.h"
+#include "Window.h"
 
 int main () {
     Window window;
-    InitWindow(&window, 5, 3);
+    InitWindow(&window, 100, 20);
     DrawWindow(&window);
     DestroyWindow(&window);
     return 0;
